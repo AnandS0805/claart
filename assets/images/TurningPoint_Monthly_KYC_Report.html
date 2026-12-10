@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TurningPoint | Monthly KYC Report</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--ink:#172033;--muted:#667085;--line:#e7ebf2;--blue:#4263eb;--teal:#12a594;--pale:#edf1ff;--shadow:0 8px 28px rgba(25,40,75,.06)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink)}.wrap{max-width:1180px;margin:0 auto;padding:34px 24px 48px}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:26px}.eyebrow{font-size:12px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}h1{font-size:clamp(26px,4vw,36px);margin:7px 0 8px;letter-spacing:-.04em}.sub{color:var(--muted);font-size:14px}.period{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:#475467;font-size:13px;white-space:nowrap;box-shadow:var(--shadow)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}.metric-label{font-size:13px;color:var(--muted);font-weight:600}.metric{font-size:30px;font-weight:780;letter-spacing:-.04em;margin:9px 0 4px}.metric-note{font-size:12px;color:var(--muted)}.green{color:var(--teal)}.content{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,.85fr);gap:18px;margin-bottom:18px}.section-title{font-size:16px;font-weight:750;margin:0 0 5px}.section-sub{font-size:12px;color:var(--muted);margin-bottom:18px}.chart-wrap{width:100%;overflow:hidden}.chart{width:100%;height:auto;display:block}.legend{display:flex;gap:18px;align-items:center;font-size:12px;color:var(--muted);margin-top:8px}.dot{display:inline-block;width:9px;height:9px;border-radius:3px;background:var(--blue);margin-right:6px}.insight{padding:14px 0;border-bottom:1px solid var(--line)}.insight:last-child{border:0;padding-bottom:0}.insight strong{display:block;font-size:14px;margin-bottom:5px}.insight p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}.table-card{margin-bottom:18px}.table-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:15px}.table{width:100%;border-collapse:collapse;font-size:13px}.table th{text-align:left;color:var(--muted);font-weight:650;background:#f8f9fc}.table th,.table td{padding:12px 14px;border-bottom:1px solid var(--line)}.table td:last-child,.table th:last-child{text-align:right}.table tr:last-child td{border-bottom:0;font-weight:750}.bar-cell{width:42%}.bar-track{height:7px;background:#eef1f7;border-radius:20px;overflow:hidden;min-width:80px}.bar-fill{height:100%;background:linear-gradient(90deg,#4263eb,#6c83f5);border-radius:20px}.pill{display:inline-block;background:#eaf8f5;color:#087f70;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:700}.foot{color:var(--muted);font-size:11px;line-height:1.6;text-align:center;padding:8px 0}.actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:white;color:#344054;border-radius:9px;padding:8px 11px;font-size:12px;font-weight:650;cursor:pointer}.btn:hover{background:#f8f9fc}@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.content{grid-template-columns:1fr}.top{flex-direction:column}.period{white-space:normal}}@media(max-width:480px){.wrap{padding:22px 14px}.grid{gap:10px}.card{padding:15px}.metric{font-size:25px}.table th,.table td{padding:10px 8px;font-size:12px}.bar-cell{display:none}}
+@media print{body{background:white}.wrap{max-width:none;padding:12px}.card{box-shadow:none;break-inside:avoid}.actions{display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <div><div class="eyebrow">TurningPoint · Analytics</div><h1>Monthly KYC Approval Report</h1><div class="sub">A month-wise view of user KYC approvals based on the supplied CSV data.</div></div>
+    <div class="period">Reporting period: <strong>Jul 2025 – Feb 2026</strong></div>
+  </header>
+  <section class="grid" aria-label="Summary metrics">
+    <div class="card"><div class="metric-label">Total user records</div><div class="metric">1,001</div><div class="metric-note">Rows in source CSV</div></div>
+    <div class="card"><div class="metric-label">Approved KYC</div><div class="metric green">1,001</div><div class="metric-note">All records have approved status</div></div>
+    <div class="card"><div class="metric-label">Approval rate</div><div class="metric green">100%</div><div class="metric-note">Approved ÷ total records</div></div>
+    <div class="card"><div class="metric-label">Months covered</div><div class="metric">8</div><div class="metric-note">Based on KYC approval date</div></div>
+  </section>
+  <section class="content">
+    <div class="card">
+      <h2 class="section-title">Monthly KYC approvals</h2><div class="section-sub">Count of records grouped by the month of <code>kycApprovedDate</code>.</div>
+      <div class="chart-wrap"><svg id="barChart" class="chart" viewBox="0 0 760 330" role="img" aria-label="Bar chart showing monthly KYC approvals"></svg></div>
+      <div class="legend"><span><i class="dot"></i>Approved users</span><span>Values are shown above each bar</span></div>
+    </div>
+    <div class="card">
+      <h2 class="section-title">Key observations</h2><div class="section-sub">Highlights from the monthly distribution.</div>
+      <div class="insight"><strong>July 2025 led the period</strong><p>401 approvals, representing 40.1% of all records.</p></div>
+      <div class="insight"><strong>Activity declined month over month</strong><p>Monthly approvals fell from 401 in July to 1 in February 2026.</p></div>
+      <div class="insight"><strong>First three months contributed 88.9%</strong><p>July, August and September together account for 889 approvals.</p></div>
+      <div class="insight"><strong>All records are approved</strong><p>The source contains 1,001 approved records and no missing approval dates.</p></div>
+    </div>
+  </section>
+  <section class="card table-card">
+    <div class="table-head"><div><h2 class="section-title">Month-wise breakdown</h2><div class="section-sub" style="margin:5px 0 0">Approved users and percentage of total records.</div></div><div class="actions"><button class="btn" onclick="window.print()">Print / Save PDF</button></div></div>
+    <div style="overflow-x:auto"><table class="table"><thead><tr><th>Month</th><th>Approved users</th><th class="bar-cell">Share of total</th><th>Percentage</th></tr></thead><tbody id="monthlyRows"></tbody><tfoot><tr><td>Total</td><td>1,001</td><td class="bar-cell"></td><td>100.0%</td></tr></tfoot></table></div>
+  </section>
+  <section class="card">
+    <h2 class="section-title">Trend interpretation</h2><div class="section-sub">What the pattern may indicate.</div>
+    <p style="font-size:13px;line-height:1.7;color:#475467;margin:0">The dataset shows a pronounced reduction in approved KYC records after September 2025. This report describes the observed pattern only; the CSV does not identify the reason for the decline. Further operational or campaign data would be needed to explain the change.</p>
+  </section>
+  <footer class="foot">Source: TurningPoint.users.csv · Grouped by KYC approval month · Dates parsed from kycApprovedDate (UTC).<br>Report contains aggregated figures only; personal user details are not displayed.</footer>
+</main>
+<script>
+const monthly=[
+ {month:'Jul 2025',count:401},{month:'Aug 2025',count:295},{month:'Sep 2025',count:193},{month:'Oct 2025',count:79},
+ {month:'Nov 2025',count:24},{month:'Dec 2025',count:7},{month:'Jan 2026',count:1},{month:'Feb 2026',count:1}
+];
+const total=monthly.reduce((s,d)=>s+d.count,0), max=Math.max(...monthly.map(d=>d.count));
+const tbody=document.getElementById('monthlyRows');
+monthly.forEach(d=>{const pct=d.count/total*100;const tr=document.createElement('tr');tr.innerHTML=`<td>${d.month}</td><td><strong>${d.count.toLocaleString('en-IN')}</strong></td><td class="bar-cell"><div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div></td><td>${pct.toFixed(1)}%</td>`;tbody.appendChild(tr)});
+// Draw a responsive, dependency-free SVG bar chart.
+const svg=document.getElementById('barChart'), NS='http://www.w3.org/2000/svg';
+function node(tag,attrs,text){const el=document.createElementNS(NS,tag);Object.entries(attrs||{}).forEach(([k,v])=>el.setAttribute(k,v));if(text!==undefined)el.textContent=text;svg.appendChild(el);return el}
+const W=760,H=330,L=54,R=18,T=25,B=62,plotW=W-L-R,plotH=H-T-B;
+[0,100,200,300,400].forEach(v=>{const y=T+plotH-(v/450)*plotH;node('line',{x1:L,y1:y,x2:W-R,y2:y,stroke:'#e9edf4','stroke-width':1});node('text',{x:L-12,y:y+4,'text-anchor':'end',fill:'#8992a3','font-size':11},String(v))});
+const slot=plotW/monthly.length,bw=Math.min(48,slot*.56);
+monthly.forEach((d,i)=>{const x=L+i*slot+(slot-bw)/2,h=d.count/450*plotH,y=T+plotH-h;node('rect',{x,y,width:bw,height:Math.max(h,2),rx:6,fill:'#4263eb'});node('text',{x:x+bw/2,y:Math.max(y-9,T+10),'text-anchor':'middle',fill:'#344054','font-size':12,'font-weight':700},String(d.count));node('text',{x:x+bw/2,y:H-27,'text-anchor':'middle',fill:'#667085','font-size':11},d.month.split(' ')[0]);node('text',{x:x+bw/2,y:H-12,'text-anchor':'middle',fill:'#98a2b3','font-size':10},d.month.split(' ')[1])});
+</script>
+</body></html>

@@ -1,0 +1,264 @@
+PASS  desktop index.html: no horizontal overflow (0px)
+PASS  desktop index.html: images load []
+PASS  desktop index.html: 5 WhatsApp links -> 919687700895
+PASS  desktop index.html: 4 call links
+PASS  desktop index.html: no dead links []
+PASS  anchor http://localhost:8765/index.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop hotspot 0 -> "Chimney"
+PASS  desktop hotspot 1 -> "Glass-front wall units"
+PASS  desktop hotspot 2 -> "Tall appliance unit"
+PASS  desktop hotspot 3 -> "Worktop & backsplash"
+PASS  desktop hotspot 4 -> "Handle profile"
+PASS  desktop hotspot 5 -> "Deep drawers"
+PASS  desktop spot next wraps
+PASS  desktop mood 1 active [1]
+PASS  desktop mood 2 active [2]
+PASS  desktop mood 0 active [0]
+PASS  desktop nav Showroom scrolls to section (top=0)
+PASS  desktop index.html: console/page errors []
+PASS  desktop kitchens.html: no horizontal overflow (0px)
+PASS  desktop kitchens.html: images load []
+PASS  desktop kitchens.html: 6 WhatsApp links -> 919687700895
+PASS  desktop kitchens.html: 3 call links
+PASS  desktop kitchens.html: no dead links []
+PASS  anchor http://localhost:8765/kitchens.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop lightbox opens + next (g/kitchen-elevation.webp -> ts/img/kitchen-sage.webp)
+PASS  desktop lightbox closes
+PASS  desktop kitchens.html: console/page errors []
+PASS  desktop wardrobes.html: no horizontal overflow (0px)
+PASS  desktop wardrobes.html: images load []
+PASS  desktop wardrobes.html: 6 WhatsApp links -> 919687700895
+PASS  desktop wardrobes.html: 3 call links
+PASS  desktop wardrobes.html: no dead links []
+PASS  anchor http://localhost:8765/wardrobes.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop wardrobes.html: console/page errors []
+PASS  desktop bedrooms.html: no horizontal overflow (0px)
+PASS  desktop bedrooms.html: images load []
+PASS  desktop bedrooms.html: 6 WhatsApp links -> 919687700895
+PASS  desktop bedrooms.html: 3 call links
+PASS  desktop bedrooms.html: no dead links []
+PASS  anchor http://localhost:8765/bedrooms.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop bedrooms.html: console/page errors []
+PASS  desktop bathroom-fittings.html: no horizontal overflow (0px)
+PASS  desktop bathroom-fittings.html: images load []
+PASS  desktop bathroom-fittings.html: 6 WhatsApp links -> 919687700895
+PASS  desktop bathroom-fittings.html: 3 call links
+PASS  desktop bathroom-fittings.html: no dead links []
+PASS  anchor http://localhost:8765/bathroom-fittings.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop bathroom-fittings.html: console/page errors []
+PASS  desktop vanities.html: no horizontal overflow (0px)
+PASS  desktop vanities.html: images load []
+PASS  desktop vanities.html: 6 WhatsApp links -> 919687700895
+PASS  desktop vanities.html: 3 call links
+PASS  desktop vanities.html: no dead links []
+PASS  anchor http://localhost:8765/vanities.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop vanities.html: console/page errors []
+PASS  desktop chimneys.html: no horizontal overflow (0px)
+PASS  desktop chimneys.html: images load []
+PASS  desktop chimneys.html: 6 WhatsApp links -> 919687700895
+PASS  desktop chimneys.html: 3 call links
+PASS  desktop chimneys.html: no dead links []
+PASS  anchor http://localhost:8765/chimneys.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop chimneys.html: console/page errors []
+PASS  desktop tv-units.html: no horizontal overflow (0px)
+PASS  desktop tv-units.html: images load []
+PASS  desktop tv-units.html: 6 WhatsApp links -> 919687700895
+PASS  desktop tv-units.html: 3 call links
+PASS  desktop tv-units.html: no dead links []
+PASS  anchor http://localhost:8765/tv-units.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop tv-units.html: console/page errors []
+PASS  desktop contact.html: no horizontal overflow (0px)
+PASS  desktop contact.html: images load []
+PASS  desktop contact.html: 7 WhatsApp links -> 919687700895
+PASS  desktop contact.html: 4 call links
+PASS  desktop contact.html: no dead links []
+PASS  anchor http://localhost:8765/contact.html#main exists
+PASS  anchor http://localhost:8765/index.html#collections exists
+PASS  anchor http://localhost:8765/index.html#details exists
+PASS  anchor http://localhost:8765/index.html#craft exists
+PASS  anchor http://localhost:8765/index.html#showroom exists
+PASS  desktop empty submit -> 3 invalid fields
+PASS  desktop no fake success on invalid
+PASS  desktop bad phone rejected
+PASS  desktop bad email rejected
+PASS  desktop valid -> honest result + WA prefill
+PASS  desktop edit returns to form
+PASS  desktop contact.html: console/page errors []
+PASS  tablet index.html: no horizontal overflow (0px)
+PASS  tablet index.html: images load []
+PASS  tablet index.html: 5 WhatsApp links -> 919687700895
+PASS  tablet index.html: 4 call links
+PASS  tablet index.html: no dead links []
+PASS  tablet hotspot 0 -> "Chimney"
+PASS  tablet hotspot 1 -> "Glass-front wall units"
+PASS  tablet hotspot 2 -> "Tall appliance unit"
+PASS  tablet hotspot 3 -> "Worktop & backsplash"
+PASS  tablet hotspot 4 -> "Handle profile"
+PASS  tablet hotspot 5 -> "Deep drawers"
+PASS  tablet spot next wraps
+PASS  tablet mood 1 active [1]
+PASS  tablet mood 2 active [2]
+PASS  tablet mood 0 active [0]
+PASS  tablet mobile menu Craft scrolls to section (top=0)
+PASS  tablet index.html: console/page errors []
+PASS  tablet kitchens.html: no horizontal overflow (0px)
+PASS  tablet kitchens.html: images load []
+PASS  tablet kitchens.html: 6 WhatsApp links -> 919687700895
+PASS  tablet kitchens.html: 3 call links
+PASS  tablet kitchens.html: no dead links []
+PASS  tablet lightbox opens + next (g/kitchen-elevation.webp -> ts/img/kitchen-sage.webp)
+PASS  tablet lightbox closes
+PASS  tablet kitchens.html: console/page errors []
+PASS  tablet wardrobes.html: no horizontal overflow (0px)
+PASS  tablet wardrobes.html: images load []
+PASS  tablet wardrobes.html: 6 WhatsApp links -> 919687700895
+PASS  tablet wardrobes.html: 3 call links
+PASS  tablet wardrobes.html: no dead links []
+PASS  tablet wardrobes.html: console/page errors []
+PASS  tablet bedrooms.html: no horizontal overflow (0px)
+PASS  tablet bedrooms.html: images load []
+PASS  tablet bedrooms.html: 6 WhatsApp links -> 919687700895
+PASS  tablet bedrooms.html: 3 call links
+PASS  tablet bedrooms.html: no dead links []
+PASS  tablet bedrooms.html: console/page errors []
+PASS  tablet bathroom-fittings.html: no horizontal overflow (0px)
+PASS  tablet bathroom-fittings.html: images load []
+PASS  tablet bathroom-fittings.html: 6 WhatsApp links -> 919687700895
+PASS  tablet bathroom-fittings.html: 3 call links
+PASS  tablet bathroom-fittings.html: no dead links []
+PASS  tablet bathroom-fittings.html: console/page errors []
+PASS  tablet vanities.html: no horizontal overflow (0px)
+PASS  tablet vanities.html: images load []
+PASS  tablet vanities.html: 6 WhatsApp links -> 919687700895
+PASS  tablet vanities.html: 3 call links
+PASS  tablet vanities.html: no dead links []
+PASS  tablet vanities.html: console/page errors []
+PASS  tablet chimneys.html: no horizontal overflow (0px)
+PASS  tablet chimneys.html: images load []
+PASS  tablet chimneys.html: 6 WhatsApp links -> 919687700895
+PASS  tablet chimneys.html: 3 call links
+PASS  tablet chimneys.html: no dead links []
+PASS  tablet chimneys.html: console/page errors []
+PASS  tablet tv-units.html: no horizontal overflow (0px)
+PASS  tablet tv-units.html: images load []
+PASS  tablet tv-units.html: 6 WhatsApp links -> 919687700895
+PASS  tablet tv-units.html: 3 call links
+PASS  tablet tv-units.html: no dead links []
+PASS  tablet tv-units.html: console/page errors []
+PASS  tablet contact.html: no horizontal overflow (0px)
+PASS  tablet contact.html: images load []
+PASS  tablet contact.html: 7 WhatsApp links -> 919687700895
+PASS  tablet contact.html: 4 call links
+PASS  tablet contact.html: no dead links []
+PASS  tablet empty submit -> 3 invalid fields
+PASS  tablet no fake success on invalid
+PASS  tablet bad phone rejected
+PASS  tablet bad email rejected
+PASS  tablet valid -> honest result + WA prefill
+PASS  tablet edit returns to form
+PASS  tablet contact.html: console/page errors []
+PASS  mobile index.html: no horizontal overflow (0px)
+PASS  mobile index.html: images load []
+PASS  mobile index.html: 5 WhatsApp links -> 919687700895
+PASS  mobile index.html: 4 call links
+PASS  mobile index.html: no dead links []
+PASS  mobile hotspot 0 -> "Chimney"
+PASS  mobile hotspot 1 -> "Glass-front wall units"
+PASS  mobile hotspot 2 -> "Tall appliance unit"
+PASS  mobile hotspot 3 -> "Worktop & backsplash"
+PASS  mobile hotspot 4 -> "Handle profile"
+PASS  mobile hotspot 5 -> "Deep drawers"
+PASS  mobile spot next wraps
+PASS  mobile mood 1 active [1]
+PASS  mobile mood 2 active [2]
+PASS  mobile mood 0 active [0]
+PASS  mobile mobile menu Craft scrolls to section (top=-0)
+PASS  mobile index.html: console/page errors []
+PASS  mobile kitchens.html: no horizontal overflow (0px)
+PASS  mobile kitchens.html: images load []
+PASS  mobile kitchens.html: 6 WhatsApp links -> 919687700895
+PASS  mobile kitchens.html: 3 call links
+PASS  mobile kitchens.html: no dead links []
+PASS  mobile lightbox opens + next (g/kitchen-elevation.webp -> ts/img/kitchen-sage.webp)
+PASS  mobile lightbox closes
+PASS  mobile kitchens.html: console/page errors []
+PASS  mobile wardrobes.html: no horizontal overflow (0px)
+PASS  mobile wardrobes.html: images load []
+PASS  mobile wardrobes.html: 6 WhatsApp links -> 919687700895
+PASS  mobile wardrobes.html: 3 call links
+PASS  mobile wardrobes.html: no dead links []
+PASS  mobile wardrobes.html: console/page errors []
+PASS  mobile bedrooms.html: no horizontal overflow (0px)
+PASS  mobile bedrooms.html: images load []
+PASS  mobile bedrooms.html: 6 WhatsApp links -> 919687700895
+PASS  mobile bedrooms.html: 3 call links
+PASS  mobile bedrooms.html: no dead links []
+PASS  mobile bedrooms.html: console/page errors []
+PASS  mobile bathroom-fittings.html: no horizontal overflow (0px)
+PASS  mobile bathroom-fittings.html: images load []
+PASS  mobile bathroom-fittings.html: 6 WhatsApp links -> 919687700895
+PASS  mobile bathroom-fittings.html: 3 call links
+PASS  mobile bathroom-fittings.html: no dead links []
+PASS  mobile bathroom-fittings.html: console/page errors []
+PASS  mobile vanities.html: no horizontal overflow (0px)
+PASS  mobile vanities.html: images load []
+PASS  mobile vanities.html: 6 WhatsApp links -> 919687700895
+PASS  mobile vanities.html: 3 call links
+PASS  mobile vanities.html: no dead links []
+PASS  mobile vanities.html: console/page errors []
+PASS  mobile chimneys.html: no horizontal overflow (0px)
+PASS  mobile chimneys.html: images load []
+PASS  mobile chimneys.html: 6 WhatsApp links -> 919687700895
+PASS  mobile chimneys.html: 3 call links
+PASS  mobile chimneys.html: no dead links []
+PASS  mobile chimneys.html: console/page errors []
+PASS  mobile tv-units.html: no horizontal overflow (0px)
+PASS  mobile tv-units.html: images load []
+PASS  mobile tv-units.html: 6 WhatsApp links -> 919687700895
+PASS  mobile tv-units.html: 3 call links
+PASS  mobile tv-units.html: no dead links []
+PASS  mobile tv-units.html: console/page errors []
+PASS  mobile contact.html: no horizontal overflow (0px)
+PASS  mobile contact.html: images load []
+PASS  mobile contact.html: 7 WhatsApp links -> 919687700895
+PASS  mobile contact.html: 4 call links
+PASS  mobile contact.html: no dead links []
+PASS  mobile empty submit -> 3 invalid fields
+PASS  mobile no fake success on invalid
+PASS  mobile bad phone rejected
+PASS  mobile bad email rejected
+PASS  mobile valid -> honest result + WA prefill
+PASS  mobile edit returns to form
+PASS  mobile contact.html: console/page errors []
