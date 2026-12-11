@@ -74,3 +74,11 @@ The form validates every field (name, Indian mobile number, optional email, inte
 - If the visitor's device has "reduce motion" turned on, all scroll animation, the preloader and smooth scrolling are switched off and the content shows normally.
 - If WebGL is not available, the hero shows the normal photo.
 - The site includes keyboard-reachable hotspots, chips, lightbox (arrow keys and Esc) and menu, a skip link, alt text and visible focus styles.
+
+## Editing the CSS / JS (important)
+
+To keep the site fast, the CSS and our own scripts that the website loads are **minified** (and Bootstrap has its unused rules removed).
+The readable originals live in `_src/` (`_src/css/*.css`, `_src/js/*.js`).
+
+1. Edit the file in `_src/`, never the one in `site/css` or `site/js`.
+2. Run `python tools/optimize.py` (needs Node.js), then `python build.py`.

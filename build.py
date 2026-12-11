@@ -71,7 +71,7 @@ def header(active=""):
     return f'''<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" role="banner">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="CLAART home"><img src="assets/logo/claart-logo-white.png" alt="claart — heart to heart" width="700" height="467"></a>
+    <a class="brand" href="index.html" aria-label="CLAART home"><img src="assets/logo/claart-logo-white.webp" alt="claart — heart to heart" width="700" height="467"></a>
     <nav aria-label="Main"><ul class="nav-main">
       {nav(home + "#collections", "Collections", "collections")}
       {nav(home + "#details", "Details", "details")}
@@ -87,7 +87,7 @@ def header(active=""):
   </div>
 </header>
 <div class="offcanvas offcanvas-end menu" tabindex="-1" id="menu" aria-label="Menu">
-  <div class="offcanvas-header"><img src="assets/logo/claart-logo-white.png" alt="claart — heart to heart" width="110" height="73" style="width:96px;height:auto"><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button></div>
+  <div class="offcanvas-header"><img src="assets/logo/claart-logo-white.webp" alt="claart — heart to heart" width="110" height="73" style="width:96px;height:auto"><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close menu"></button></div>
   <div class="offcanvas-body">
     <ul class="menu-list">
       <li><a href="{"#top" if active == "home" else "index.html"}"{' aria-current="page"' if active == "home" else ""}>Home <span aria-hidden="true">→</span></a></li>
@@ -121,15 +121,15 @@ def footer():
     </div>
   </div>
   <div class="wrap">
-    <div class="f-brand"><img src="assets/logo/claart-logo-white.png" alt="claart — heart to heart" width="700" height="467"></div>
+    <div class="f-brand"><img src="assets/logo/claart-logo-white.webp" alt="claart — heart to heart" width="700" height="467"></div>
     <div class="f-grid">
       <div><h3>Collections</h3><ul class="f-links f-links--2">{cols}</ul></div>
       <div><h3>Explore</h3><ul class="f-links"><li><a href="index.html#collections">Collections</a></li><li><a href="index.html#details">Details</a></li><li><a href="index.html#craft">Craft</a></li><li><a href="index.html#showroom">Showroom</a></li><li><a href="stories.html">Testimonials</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div><h3>Talk to us</h3><a class="f-phone" data-tel href="#"></a><ul class="f-links f-links--sm"><li><a data-wa="{WA_DEFAULT}" href="#">Chat on WhatsApp</a></li><li><a href="contact.html">Send an enquiry</a></li><li><a href="{MAP_LINK}" target="_blank" rel="noopener">Get directions</a></li><li><a href="https://www.instagram.com/claartindia/" target="_blank" rel="noopener">Instagram @claartindia</a></li></ul></div>
-      <div><h3>Our promise</h3><ul class="f-promise"><li>Designed with you</li><li>Made in-house</li><li>Installed by our own team</li><li>Häfele products available</li></ul></div>
+      <div><h3>Our promise</h3><ul class="f-promise"><li>Designed with you</li><li>Made in-house</li><li>Installed by our own team</li></ul></div>
     </div>
-    <div class="f-mark" aria-hidden="true"><span>claart</span><span>claart</span></div>
-    <div class="footer-bottom"><span class="fb-copy"><img class="fb-logo" src="assets/logo/claart-logo-white.png" alt="claart — heart to heart" width="700" height="467"><span class="fb-rights">&copy; <span data-year></span> All rights reserved</span></span><span class="fb-note">Modular kitchens &amp; interiors &middot; Vapi, Gujarat</span><button class="to-top" type="button" data-top aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></button></div>
+    <div class="f-mark" aria-hidden="true"><span></span><span></span></div>
+    <div class="footer-bottom"><span class="fb-copy"><img class="fb-logo" src="assets/logo/claart-logo-white.webp" alt="claart — heart to heart" width="700" height="467"><span class="fb-rights">&copy; <span data-year></span> All rights reserved</span></span><span class="fb-note">Modular kitchens &amp; interiors &middot; Vapi, Gujarat</span><button class="to-top" type="button" data-top aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 20V4M6 10l6-6 6 6"/></svg></button></div>
   </div>
 </footer>
 <a class="wa-float" data-wa="{WA_DEFAULT}" href="#" aria-label="Chat with CLAART on WhatsApp">{ICON["wa"]}</a>
@@ -222,8 +222,8 @@ def page(title, desc, body, active="", scripts=(), extra_head="", preload="", pa
 <link rel="preload" href="assets/fonts/cormorant-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 {preload}
-<link rel="stylesheet" href="css/bootstrap.min.css">
-<link rel="stylesheet" href="css/lenis.css">
+<link rel="stylesheet" href="{ver("css/bootstrap.min.css")}">
+<link rel="stylesheet" href="{ver("css/lenis.css")}">
 <link rel="stylesheet" href="{ver("css/main.css")}">
 {extra_head}
 </head>
@@ -233,11 +233,11 @@ def page(title, desc, body, active="", scripts=(), extra_head="", preload="", pa
 {body}
 </main>
 {footer()}
-<script src="js/vendor/bootstrap.bundle.min.js" defer></script>
-<script src="js/vendor/gsap.min.js" defer></script>
-<script src="js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="js/vendor/SplitText.min.js" defer></script>
-<script src="js/vendor/lenis.min.js" defer></script>
+<script src="{ver("js/vendor/bootstrap.bundle.min.js")}" defer></script>
+<script src="{ver("js/vendor/gsap.min.js")}" defer></script>
+<script src="{ver("js/vendor/ScrollTrigger.min.js")}" defer></script>
+<script src="{ver("js/vendor/SplitText.min.js")}" defer></script>
+<script src="{ver("js/vendor/lenis.min.js")}" defer></script>
 <script src="{ver("js/main.js")}" defer></script>
 {sc}
 </body>
@@ -287,7 +287,7 @@ def home():
     spot_json = json.dumps(HOTSPOTS)
 
     body = f'''
-<div class="preloader" aria-hidden="true"><div class="preloader__inner"><img class="preloader__logo" src="assets/logo/claart-logo-white.png" alt="" width="700" height="467"><div class="preloader__bar"><i></i></div><span class="preloader__count">0%</span></div></div>
+<div class="preloader" aria-hidden="true"><div class="preloader__inner"><img class="preloader__logo" src="assets/logo/claart-logo-white.webp" alt="" width="700" height="467"><div class="preloader__bar"><i></i></div><span class="preloader__count">0%</span></div></div>
 
 <section class="m-hero" id="m-top" aria-label="Introduction">
   <div class="m-hero__ambient" aria-hidden="true"><img class="m-hero__amb is-on" src="assets/img/amb-kitchens.webp" alt="" width="64" height="43"><img class="m-hero__amb" src="assets/img/amb-wardrobes.webp" alt="" width="64" height="43"><img class="m-hero__amb" src="assets/img/amb-bedrooms.webp" alt="" width="64" height="43"><img class="m-hero__amb" src="assets/img/amb-baths.webp" alt="" width="64" height="43"></div>
@@ -340,7 +340,7 @@ def home():
       <div class="wrap">
         <p class="eyebrow">CLAART</p>
         <p class="intro__lead">Every kitchen, wardrobe and room is planned with you — then <em>built by us</em> and fitted in your home.</p>
-        <img class="intro__tag" src="assets/logo/claart-tagline-white.png" alt="heart to heart" width="700" height="131">
+        <img class="intro__tag" src="assets/logo/claart-tagline-white.webp" alt="heart to heart" width="700" height="131">
       </div>
     </div>
   </div>
